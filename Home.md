@@ -8,6 +8,7 @@ Welcome to the ShoppingList wiki!
 
 
 
+![x drawio](https://github.com/user-attachments/assets/3bee4dae-aadf-4266-b2cf-86d3b9ae3162)
 
 
 
