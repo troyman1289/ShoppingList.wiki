@@ -1,6 +1,6 @@
 Welcome to the ShoppingList wiki!
 
-![d](xxx.drawio.png)
+![ALT](s.drawio.png)
 
 
 
