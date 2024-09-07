@@ -6,7 +6,7 @@ Welcome to the ShoppingList wiki!
 
 ![text](images/i2.png)
 
-[[images/i2.png]]
+[[/images/i2.png]]
 
 
 
