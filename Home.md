@@ -1,7 +1,7 @@
 Welcome to the ShoppingList wiki!
 
 
-[[images/i2.png]]
+![ALT](https://raw.githubusercontent.com/troyman1289/ShoppingList/master/images/i2.png)
 
 
 
