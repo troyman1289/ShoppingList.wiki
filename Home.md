@@ -1,6 +1,6 @@
 Welcome to the ShoppingList wiki!
 
-![ALT](images/i2.png)
+![ALT]([[images/i2.png]])
 
 
 
